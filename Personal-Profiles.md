@@ -28,5 +28,5 @@ react native mobile
 
 #### Work Readme
 
-bla bla bla
+Accessible any time. Flexible. Mainly work in the evenings.
 
