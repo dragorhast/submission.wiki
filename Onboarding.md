@@ -1,0 +1,11 @@
+- do you know what git is? 
+- do you know what github is?
+- do you know what github wiki is?
+- do you know what a good commit looks like? https://chris.beams.io/posts/git-commit/
+- do you know what a pull request is?
+- do you know what git flow is? https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+- do you know what testing looks like?
+- do you know what a linter is?
+- do you know what continuous integration is?
+- do you know what continuous deployment is?
+- are you interested in pair programming?
