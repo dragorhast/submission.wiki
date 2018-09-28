@@ -22,3 +22,7 @@ milestone, assign some weight to them, assign them to individuals.
 When the milestone is done, merge to master and run CI. Deploy.
 
 ### Gather ideas (app, website, branding, more?)
+
+- company website
+- web app with admin dashboard and reservation system
+- mobile app with reservation system
