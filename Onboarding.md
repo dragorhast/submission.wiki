@@ -8,3 +8,6 @@
 - have you used a linter?
 - have you done continuous integration?
 - are you interested in pair programming?
+
+- gather ideas (app, website, branding, more?)
+- make sure everyone is on common ground
