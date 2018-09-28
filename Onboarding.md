@@ -13,7 +13,8 @@ Make sure everyone is on the same page:
 
 Decide on development cycle:
 
-- github issues / pull requests?
+- github issues / pull requests for features?
+- milestones for sprints?
 - scrum / extreme programming?
 
 Then gather ideas (app, website, branding, more?)
