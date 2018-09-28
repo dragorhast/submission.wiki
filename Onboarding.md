@@ -1,3 +1,5 @@
+Make sure everyone is on the same page:
+
 - have you used git? 
 - have you used github?
 - have you used github wiki?
@@ -8,6 +10,8 @@
 - have you used a linter?
 - have you done continuous integration?
 - are you interested in pair programming?
+
+Then:
 
 - gather ideas (app, website, branding, more?)
 - make sure everyone is on common ground
