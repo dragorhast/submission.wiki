@@ -23,6 +23,7 @@ When the milestone is done, merge to master and run CI. Deploy.
 
 ### Gather ideas (app, website, branding, more?)
 
+- actual hardware
 - company website
 - data management api
 - admin dashbo
