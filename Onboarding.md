@@ -1,4 +1,4 @@
-Make sure everyone is on the same page:
+## Make sure everyone is on the same page:
 
 - have you used git? 
 - have you used github?
@@ -11,10 +11,14 @@ Make sure everyone is on the same page:
 - have you done continuous integration?
 - are you interested in pair programming?
 
-Decide on development cycle:
+## Decide on development cycle:
 
 - github issues / pull requests for features?
 - milestones / projects for sprints?
 - scrum / extreme programming?
+
+Create one or many milestones for a feature, add issues for the 
+milestone, assign some weight to them, assign them to individuals. 
+When the milestone is done, merge to master and run CI. Deploy.
 
 Then gather ideas (app, website, branding, more?)
