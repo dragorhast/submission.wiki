@@ -11,4 +11,9 @@ Make sure everyone is on the same page:
 - have you done continuous integration?
 - are you interested in pair programming?
 
+Decide on development cycle:
+
+- github issues / pull requests?
+- scrum / extreme programming?
+
 Then gather ideas (app, website, branding, more?)
