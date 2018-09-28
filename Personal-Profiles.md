@@ -1,8 +1,28 @@
 - preferred technologies
-- swot
+- strengths, weaknesses, opportunities, threats
 - work readme
 
 # Alex
 
-## SWOT
+### Preferred Technologies
+
+python server w/ aoihttp backend
+javascript / typescript frontend
+react native mobile
+
+### swot
+
+- strong programmer
+- strong tooling knowledge
+- strong open source collab experience
+- happy to teach others
+
+- little soldering / electronic engineering experience
+
+- want to learn more low level stuff
+- want to learn react native
+
+### Work Readme
+
+bla bla bla
 
