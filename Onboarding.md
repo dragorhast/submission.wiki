@@ -11,7 +11,4 @@ Make sure everyone is on the same page:
 - have you done continuous integration?
 - are you interested in pair programming?
 
-Then:
-
-- gather ideas (app, website, branding, more?)
-- make sure everyone is on common ground
+Then gather ideas (app, website, branding, more?)
