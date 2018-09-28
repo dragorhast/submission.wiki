@@ -17,9 +17,11 @@ react native mobile
 - strong open source collab experience
 - happy to teach others
 
+
 - little soldering / electronic engineering experience
 
-- want to learn more low level stuff
+
+- want to learn more low level stuff (rust!)
 - want to learn react native
 
 ### Work Readme
