@@ -1,3 +1,5 @@
+https://docs.google.com/spreadsheets/d/1ZpSP9p89K7rtegU82YX-OuG9-FY79yBasGVCj_AlUIo/edit?usp=sharing
+
 - preferred technologies
 - strengths, weaknesses, opportunities, threats
 - work readme
