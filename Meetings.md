@@ -10,3 +10,38 @@
 - initialized the git repo
 - talked about project structure and team
 - built some social structure
+
+#### 06/10/18 - Alex house few hours
+
+- Got everyone set up with git hub
+- Got everyone set up with visual studio code and live share coding
+- Chatted about git flow
+    - have one main that is working then do branches off of that
+    - main branch constantly working then just take features off of it and things
+    - make lots of little commits if needed but then later on squash them down to just what people actually care about
+    - Naming is really important
+    - Branch naming doesn’t really matter, pull request name does matter
+
+- went through stage 1 requirement specs
+    - Based on stage 1 created issues in git hub and attached them to the the milestones
+
+- Assigned tasks and ownership to people
+    - Discussed how every section/task/part needs someone to have “ownership” where everyone can contribute but that person has final say and responsibility falls on to them.
+    - Writing report
+        - Alex
+    - Specifications + Requirements
+        - Seb - Full specifications issues #9 - 
+        - Sean - System section
+        - Seb - UML
+    - Risk Analysis
+        - Nathan
+    - Project Decision + Planning
+        - Alex 
+        - Most decisions have already been made so its just a case of writing down
+    - Costing
+        - Nathan
+    - Usability Testing
+        - Waiting until mockups are finished then decide
+
+- Created basic architecture overview drawing
+- Put all ideas from brainstorm into projects ideas kanban board
