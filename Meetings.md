@@ -13,6 +13,8 @@
 
 #### 06/10/18 - Alex house few hours
 
+**brainstorm graphs** : https://drive.google.com/file/d/196pmsdbEhEDNhgbd9SdgolZfmPjQq1KD/view
+
 - Got everyone set up with git hub
 - Got everyone set up with visual studio code and live share coding
 - Chatted about git flow
