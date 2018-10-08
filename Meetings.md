@@ -23,10 +23,8 @@
     - make lots of little commits if needed but then later on squash them down to just what people actually care about
     - Naming is really important
     - Branch naming doesn’t really matter, pull request name does matter
-
 - went through stage 1 requirement specs
     - Based on stage 1 created issues in git hub and attached them to the the milestones
-
 - Assigned tasks and ownership to people
     - Discussed how every section/task/part needs someone to have “ownership” where everyone can contribute but that person has final say and responsibility falls on to them.
     - Writing report
@@ -44,6 +42,13 @@
         - Nathan
     - Usability Testing
         - Waiting until mockups are finished then decide
-
 - Created basic architecture overview drawing
 - Put all ideas from brainstorm into projects ideas kanban board
+
+#### 08/10/18 - requirements planning
+
+Todo:
+
+- decide on system requirements with moscow
+- talk about CI and moving repo
+- talk about Student equipment fund
