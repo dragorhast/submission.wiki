@@ -1,9 +1,9 @@
-#### 01/10/18
+#### 01/10/18 
 
 - wrote down social preferences
 - decided on plan for saturday MVP
 
-#### 28/09/18
+#### 28/09/18 [All excluding Zac]
 
 - talked about plans
 - got everyone on same page
@@ -11,7 +11,7 @@
 - talked about project structure and team
 - built some social structure
 
-#### 06/10/18 - Alex house few hours
+#### 06/10/18 - Alex house few hours [All excluding Zac and Matt]
 
 **brainstorm graphs** : https://drive.google.com/file/d/196pmsdbEhEDNhgbd9SdgolZfmPjQq1KD/view
 
@@ -45,7 +45,7 @@
 - Created basic architecture overview drawing
 - Put all ideas from brainstorm into projects ideas kanban board
 
-#### 08/10/18 - requirements planning
+#### 08/10/18 - requirements planning [All excluding Zac and Matt]
 
 Todo:
 
