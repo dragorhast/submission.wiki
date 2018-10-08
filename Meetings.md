@@ -45,10 +45,8 @@
 - Created basic architecture overview drawing
 - Put all ideas from brainstorm into projects ideas kanban board
 
-#### 08/10/18 - requirements planning [All excluding Zac and Matt]
+#### 08/10/18 - requirements planning [All excluding Zac and Matt] an hour
 
-Todo:
-
-- decide on system requirements with moscow
-- talk about CI and moving repo
-- talk about Student equipment fund
+- decided on system requirements with moscow
+- talked about CI and moving repo
+- talked about Student equipment fund
