@@ -18,3 +18,4 @@ There are a few simple rules that we will follow when undertaking this project:
 1. Put the community's well-being first.
 2. Operate with integrity.
 3. Keep everything open.
+4. We are not out to make a profit.
