@@ -50,3 +50,17 @@
 - decided on system requirements with moscow
 - talked about CI and moving repo
 - talked about Student equipment fund
+
+#### 25/10/18 - quick update
+
+- reviewed code of conduct
+- talked about [TDD](https://en.wikipedia.org/wiki/Test-driven_development) for technical correctness, [BDD](https://en.wikipedia.org/wiki/Behavior-driven_development) for behavioral correctness
+- agreed on terminology
+- What method is going to be used for picking up the bike
+  - QR code
+  - pin code entry
+- How is the report issue actually work on the app
+  - report issue button, with a dropdown listing x most recent reservations prioritised, or the option to enter one
+  - user writes some details, and optionally picks the associated issue
+- How does admin operate the app for reports? 
+- Linking to terminology, how are we referring to each part of the system? 
