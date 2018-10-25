@@ -1,0 +1,13 @@
+- a bike is a bike
+  - locations is a property of a bike
+- a pick-up point is a predefined geographical area
+- shop is a pick-up-point with a person
+- customer is a person renting through the app
+- manager are people who manage the system
+- staff are people who moves bikes etc
+- server is the reservation system
+- pricing module is the price negotiation system
+- reports module is the report rendering system
+- app is the end user rental system
+- admin dashboard is used by the managers and staff
+- embedded is the bike tracking hardware
