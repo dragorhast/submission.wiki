@@ -1,3 +1,12 @@
+## How to plan a meeting:
+
+- open an issue on [this repo](https://github.com/dragorhast/submission/issues/new)
+- list the items you want to address
+- tag the people you want to include
+- after the meeting, add the notes to this document
+
+## Past Meetings
+
 #### 01/10/18 
 
 - wrote down social preferences
