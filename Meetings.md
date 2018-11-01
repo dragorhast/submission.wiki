@@ -2,6 +2,11 @@
 
 - open an issue with [this template](https://github.com/dragorhast/submission/issues/new?labels=meeting&title=[date]%20-%20topic)
 - list the items you want to address
+- if meeting with manager, send status report with any of the following:
+  - description of work done
+  - details of internal meetings that happened since the last manager meeting
+  - potential issues or questions
+  - next milestones
 - tag the people you want to include
 - after the meeting, add the notes to this document
 
