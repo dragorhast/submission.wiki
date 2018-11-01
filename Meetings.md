@@ -1,6 +1,6 @@
 ## How to plan a meeting:
 
-- open an issue with [this template](https://github.com/dragorhast/submission/issues/new?labels=meeting&title=date - topic)
+- open an issue with [this template](https://github.com/dragorhast/submission/issues/new?labels=meeting&title=[date]%20-%20topic)
 - list the items you want to address
 - tag the people you want to include
 - after the meeting, add the notes to this document
