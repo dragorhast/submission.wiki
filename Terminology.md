@@ -18,3 +18,8 @@
 
 - rent: you have unlocked the bike at least once, and are currently paying for time
 - reserve: there is a bike at the pick up point that will not be given away
+
+### Issues
+
+- active: the issue has not been resolved
+- closed: the issue has been resolved
