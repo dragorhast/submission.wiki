@@ -1,3 +1,5 @@
+### Entities
+
 - a bike is a bike
   - locations is a property of a bike
 - a pick-up point is a predefined geographical area
@@ -11,3 +13,8 @@
 - app is the end user rental system
 - admin dashboard is used by the managers and staff
 - embedded is the bike tracking hardware
+
+### Actions
+
+- rent: you have unlocked the bike at least once, and are currently paying for time
+- reserve: there is a bike at the pick up point that will not be given away
