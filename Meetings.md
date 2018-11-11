@@ -78,3 +78,15 @@
   - user writes some details, and optionally picks the associated issue
 - How does admin operate the app for reports? 
 - Linking to terminology, how are we referring to each part of the system? 
+
+#### 1/11/18 - First manager meeting [all except Matt]
+
+- spoke to manager
+- got pamphlet
+
+#### 8/11/18 - Compile report [all except Matt]
+
+- status update on everyone's progress
+- started compiling the report
+- finalized a number of sections
+- starting thinking about names
