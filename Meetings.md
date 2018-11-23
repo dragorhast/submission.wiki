@@ -10,6 +10,8 @@
 - tag the people you want to include
 - after the meeting, add the notes to this document
 
+"A successful meeting is one that, once it concludes, need not ever happen again."
+
 ## Past Meetings
 
 #### 01/10/18 
