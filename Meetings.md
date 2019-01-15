@@ -92,3 +92,37 @@
 - started compiling the report
 - finalized a number of sections
 - starting thinking about names
+
+#### 15/11/18 [Sean + Alex]
+- Alex plans to neaten up server with returns wrappers so that everything is easy to read
+- All JSend.FAIL messages should be inside data.messages
+- discussed how the firebaseUID is not verified and must plan how to verify in future
+- got the fakebike run.py file working on Sean’s computer to create 4 fake bikes
+- 3 endpoints currently being hit by app are
+  - POST   - /bikes/${bikeID}/rentals
+  - GET    - /users/me/rentals/current
+  - DELETE - /users/me/rentals/current
+- some changes are to be made to the rentals end points
+    - added information required
+        - pick_up_point  <— location the bike was picked up from (either stored in rental table / calculated)
+        - rental_active  <— calculated from RentalManager
+        - current_pick_up_point  <— will be empty if current bike is not currently inside a pickup point. If it is empty then the app will not render the return bike button. As we add the feature to drop off anywhere then the return bike button will be viewable at all times
+        - distance_travelled   <— not necessary right now but cool
+
+#### 15/11/18 [Sean, Alex, Nathan, Frazer, Seb]
+- discussed the bike’s 6 digit id
+    - every bike will have a 6 digit hexidec id and that id will be the first 6 digits of the bike’s primary_key (the hexidec code used for cryptography with the bike’s computer)
+    - the bike(s) endpoints must be able to accept the 6 digit ID (decision must be made if they can also accept the full primary_key as well)
+- decided that the current rental page will display
+    - cost accumulated so far
+    - how long the bike has been rented for
+    - where the bike was collected from
+    - button to return bike (if rental_active and current_pick_up_point is returned)
+- Before deadline we will focus on
+    - issues (general + bike)
+    - payments
+    - list pickup locations
+        - if possible in time also get pickup locations on to a map view
+- What will not be a focus
+  - Reservations
+  - Admin dashboard
